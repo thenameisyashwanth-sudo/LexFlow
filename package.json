@@ -1,0 +1,26 @@
+{
+  "name": "lexflow",
+  "version": "1.0.0",
+  "description": "LexFlow Full-Stack AI Legal Assistant & Case Management System",
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "legal-ai",
+    "case-management",
+    "react",
+    "nodejs",
+    "mysql",
+    "express",
+    "gemini-ai"
+  ],
+  "author": "LexFlow Team",
+  "license": "MIT"
+}
